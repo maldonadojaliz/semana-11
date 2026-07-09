@@ -1,0 +1,15 @@
+Una plataforma tecnológica que promueve la participación ciudadana debe tener una base de datos para almacenar la información de manera organizada.
+
+La base de datos permite guardar causas, usuarios y apoyos de forma estructurada.
+
+La autenticación de usuarios es importante para saber quién realiza cada acción dentro del sistema.
+
+También permite restringir el acceso a ciertas funciones sensibles.
+
+La protección de la información es fundamental para evitar problemas de privacidad y seguridad.
+
+Los datos personales deben mantenerse seguros y no ser visibles públicamente.
+
+Esto genera confianza en los usuarios de la plataforma.
+
+En conjunto, estos elementos permiten que la aplicación sea segura, funcional y confiable.

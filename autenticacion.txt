@@ -1,0 +1,13 @@
+El login en una aplicación permite identificar a un usuario antes de darle acceso al sistema.
+
+Esto asegura que cada persona tenga un acceso controlado y personalizado.
+
+Algunas rutas deben estar protegidas porque contienen información privada o permiten realizar acciones importantes.
+
+Por ejemplo, crear causas o registrar apoyos no debería estar disponible para usuarios no autenticados.
+
+Es importante proteger los datos para evitar accesos no autorizados.
+
+No se deben exponer contraseñas, datos personales, tokens, claves API ni información sensible.
+
+La autenticación ayuda a mantener la seguridad y confianza en la plataforma.
